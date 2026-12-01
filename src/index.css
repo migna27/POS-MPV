@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Segoe UI Variable Display", "Segoe UI", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-navy-950: #09192C;
+  --color-navy-900: #0F2744;
+  --color-navy-800: #16365C;
+  --color-fluent-blue: #0067C0;
+  --color-fluent-blue-hover: #005A9E;
+  --color-fluent-canvas: #F3F2F1;
+  --color-fluent-border: #E1DFDD;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f3f2f1;
+    color: #201f1e;
+    font-size: 13px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Microsoft Fluent Elevation Depth-4 & Depth-8 */
+.fluent-surface {
+  background-color: #ffffff;
+  border: 1px solid #e1dfdd;
+  box-shadow: 0 1.6px 3.6px 0 rgba(0, 0, 0, 0.06), 0 0.3px 0.9px 0 rgba(0, 0, 0, 0.04);
+}
+
+.fluent-dialog {
+  background-color: #ffffff;
+  border: 1px solid #d2d0ce;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16), 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Subtle Windows 11 thin scrollbars */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(121, 119, 117, 0.35);
+  border-radius: 3px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(96, 94, 92, 0.6);
+}
+
+@media print {
+  html,
+  body,
+  #root {
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-container {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}

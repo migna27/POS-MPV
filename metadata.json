@@ -1,0 +1,6 @@
+{
+  "name": "Abarrotes el Profe — POS, Inventario y Créditos NFC",
+  "description": "Prototipo funcional interactivo del ecosistema de Punto de Venta (POS), inventario multi-unidad, créditos con tarjetas NFC y panel administrativo para Abarrotes el Profe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
